@@ -1,0 +1,8 @@
+{
+  "guests": 12,
+  "kids": 2,
+  "vegetarians": 1,
+  "appetite": "regular",
+  "hours": 4,
+  "start": "12:00"
+}
